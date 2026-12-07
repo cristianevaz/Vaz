@@ -58,15 +58,6 @@ footer{margin-top:50px;font-size:13px;color:var(--muted)}
 .hero .thesis em{color:var(--red);font-style:italic}
 .hero .who{max-width:36em;margin-top:24px;font-size:19px;font-weight:400;line-height:1.45;letter-spacing:0}
 
-/* ---------- perguntas ---------- */
-.questions{margin:0;padding:0;list-style:none}
-.questions li{border-bottom:1px solid var(--soft)}
-.questions li:last-child{border-bottom:0}
-.questions a{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 24px;padding:16px 0;text-decoration:none}
-.questions span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,3vw,32px);line-height:1.2}
-.questions b{font-size:14px;color:var(--muted);font-weight:600}
-.questions a:hover span,.questions a:hover b{color:var(--red)}
-
 /* ---------- projetos: cada um com sua placa ---------- */
 .row{grid-template-columns:52px minmax(0,1fr) 220px}
 .row.small{grid-template-columns:52px minmax(0,1fr)}
@@ -115,11 +106,6 @@ footer{margin-top:50px;font-size:13px;color:var(--muted)}
     <p class="who" id="intro"></p>
   </header>
 
-  <section aria-labelledby="h-q">
-    <h2 id="h-q">Perguntas em aberto</h2>
-    <ul class="questions" id="questions"></ul>
-  </section>
-
   <section aria-labelledby="h-proj">
     <h2 id="h-proj">Para jogar e usar</h2>
     <div id="projects"></div>
@@ -166,14 +152,6 @@ footer{margin-top:50px;font-size:13px;color:var(--muted)}
 const SITE = {
   intro: "Nem sempre me interessam as respostas mais rápidas, mas as perguntas que elas deixam para trás. Gosto de questionar, conectar ideias e experimentar outras perspectivas.",
   ebookId: "1N1F5XwkvPOSYqJ38aq3U9qm5bgmhARHX",
-  /* Perguntas em aberto: cada uma leva a um post do LinkedIn. [pergunta, rótulo, link] */
-  questions: [
-    ["O que a amostra deixa passar?", "Carrossel no LinkedIn", "https://lnkd.in/p/dtiMBp48"],
-    ["Existe evidência em ata ou é apenas protocolo?", "Post no LinkedIn", "https://lnkd.in/p/dyp3SRas"],
-    ["O prazo das novas normas é mesmo 2027?", "Artigo no LinkedIn", "https://lnkd.in/p/dEw2MjPa"],
-    ["Sua estrutura de controles aguenta a reforma tributária?", "Carrossel no LinkedIn", "https://lnkd.in/p/dymkDQRt"],
-    ["O que entregamos à IA sem perceber?", "Artigo no LinkedIn", "https://lnkd.in/p/deTZR-rA"]
-  ],
   linkedin: "https://www.linkedin.com/in/cristianevaz",
   about: [
     "Comecei em auditoria externa e hoje trabalho com riscos e controles internos. No caminho, passei por fraude, due diligence, SOX e análise de dados com Python.",
@@ -250,9 +228,6 @@ const ART = {
   ebook: range(6).map((i) => `<path class="l" d="M52 ${30 + i * 20}H204"/><path class="lr" d="M18 ${23 + i * 20}l6 7l12 -15"/>`).join("")
 };
 const plate = (k) => ART[k] ? `<svg class="plate" viewBox="0 0 220 150" aria-hidden="true">${ART[k]}</svg>` : "";
-$("questions").innerHTML = SITE.questions
-  .map(([q, where, url]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener"><span>${esc(q)}</span><b>${esc(where)} →</b></a></li>`)
-  .join("");
 $("bookDownload").href = "https://drive.google.com/uc?export=download&id=" + SITE.ebookId;
 $("bookRead").href = "https://drive.google.com/file/d/" + SITE.ebookId + "/view";
 
