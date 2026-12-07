@@ -1,668 +1,276 @@
 <!doctype html>
 <html lang="pt-BR">
-  <head>
-    <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width,initial-scale=1" />
-    <title>Cristiane Vaz · Analisar, questionar, construir</title>
-    <meta
-      name="description"
-      content="Cristiane Vaz resolve problemas, questiona sistemas e transforma ideias complexas em coisas simples: jogos, ferramentas, ficção e textos."
-    />
-    <meta
-      property="og:title"
-      content="Cristiane Vaz · Analisar, questionar, construir"
-    />
-    <meta
-      property="og:description"
-      content="Jogos, ferramentas, ficção e textos sobre o que acontece entre a expectativa e a realidade."
-    />
-    <meta property="og:type" content="website" />
-    <link
-      rel="icon"
-      href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Cpath d='M6 17c3 2 5 5 6 8 4-9 9-15 15-19' fill='none' stroke='%23961f1c' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"
-    />
-    <link
-      href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap"
-      rel="stylesheet"
-    />
-    <style>
-      :root {
-        color-scheme: light;
-        --paper: #fbfbfa;
-        --ink: #111;
-        --muted: #5f6368;
-        --rule: #111;
-        --soft: #d9d9d6;
-        --red: #961f1c;
-        --serif: "Newsreader", Georgia, "Times New Roman", serif;
-        --f: "Bricolage Grotesque", "Helvetica Neue", Arial, sans-serif;
-      }
-      * {
-        box-sizing: border-box;
-      }
-      html {
-        background: var(--paper);
-      }
-      body {
-        margin: 0;
-        font-family: var(--f);
-        font-size: 17px;
-        line-height: 1.55;
-        color: var(--ink);
-        background: var(--paper);
-        -webkit-font-smoothing: antialiased;
-      }
-      a {
-        color: inherit;
-      }
-      :focus-visible {
-        outline: 3px solid var(--red);
-        outline-offset: 3px;
-      }
-      .page {
-        max-width: 1080px;
-        margin: 0 auto;
-        padding: 0 28px 40px;
-      }
-      .top {
-        display: flex;
-        justify-content: space-between;
-        align-items: center;
-        padding: 22px 0;
-        font-weight: 600;
-        font-size: 15px;
-      }
-      .top a {
-        text-decoration: none;
-        border-bottom: 2px solid var(--red);
-        padding-bottom: 1px;
-      }
-      .top a:hover {
-        background: var(--red);
-        color: #fff;
-      }
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width,initial-scale=1" />
+<title>Cristiane Vaz · Analisar, questionar, construir</title>
+<meta name="description" content="Cristiane Vaz resolve problemas, questiona sistemas e transforma ideias complexas em coisas simples: jogos, ferramentas, ficção e textos." />
+<meta property="og:title" content="Cristiane Vaz · Analisar, questionar, construir" />
+<meta property="og:description" content="Jogos, ferramentas, ficção e textos sobre o que acontece entre a expectativa e a realidade." />
+<meta property="og:type" content="website" />
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23111'/%3E%3Cpath d='M6 17c3 2 5 5 6 8 4-9 9-15 15-19' fill='none' stroke='%23961f1c' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E" />
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,400;12..96,600;12..96,800&family=Newsreader:ital,opsz,wght@1,6..72,400;1,6..72,500&display=swap" rel="stylesheet" />
+<style>
+:root{color-scheme:light;--paper:#fbfbfa;--ink:#111;--muted:#5f6368;--rule:#111;--soft:#d9d9d6;--red:#961f1c;--serif:"Newsreader",Georgia,"Times New Roman",serif;--f:"Bricolage Grotesque","Helvetica Neue",Arial,sans-serif}
+*{box-sizing:border-box}
+html{background:var(--paper)}
+body{margin:0;font-family:var(--f);font-size:17px;line-height:1.55;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--red);outline-offset:3px}
+.page{max-width:1080px;margin:0 auto;padding:0 28px 40px}
+.top{display:flex;justify-content:space-between;align-items:center;padding:22px 0;font-weight:600;font-size:15px}
+.top a{text-decoration:none;border-bottom:2px solid var(--red);padding-bottom:1px}
+.top a:hover{background:var(--red);color:#fff}
+.hero{padding:clamp(40px,8vw,96px) 0 clamp(36px,6vw,72px)}
+h1{margin:0;font-weight:800;font-size:clamp(56px,13.5vw,100px);line-height:.88;letter-spacing:-.045em}
+.hero p{margin:clamp(24px,4vw,36px) 0 0;max-width:24em;font-size:clamp(22px,3.3vw,36px);line-height:1.18;font-weight:600;letter-spacing:-.02em}
+h2{margin:0 0 6px;font-size:15px;font-weight:600;color:var(--muted);letter-spacing:0}
+section{border-top:3px solid var(--rule);padding-top:14px;margin-top:20px}
+.row{display:grid;grid-template-columns:52px minmax(0,1fr);gap:0 18px;padding:26px 0;border-bottom:1px solid var(--soft)}
+.row:last-child{border-bottom:0}
+.tick{width:44px;height:44px;margin-top:4px;overflow:visible}
+.tick path{fill:none;stroke:var(--red);stroke-width:4.2;stroke-linecap:round;stroke-linejoin:round;stroke-dasharray:70;stroke-dashoffset:0;animation:draw .55s cubic-bezier(.5,0,.2,1) both;animation-delay:calc(.35s + var(--i)*.22s)}
+.tick.open rect{fill:none;stroke:var(--ink);stroke-width:2.6;stroke-dasharray:5 5}
+@keyframes draw{from{stroke-dashoffset:70}to{stroke-dashoffset:0}}
+.row h3{margin:0;font-size:clamp(26px,4.4vw,46px);line-height:1.05;letter-spacing:-.03em;font-weight:800}
+.row h3 a{text-decoration:none;background:linear-gradient(var(--red),var(--red)) 0 100%/0 .09em no-repeat;transition:background-size .25s}
+.row h3 a:hover{background-size:100% .09em}
+.row p{margin:10px 0 0;max-width:58ch;color:#2b2e32}
+.meta{margin-top:10px;font-size:14px;font-weight:600;color:var(--muted)}
+.row.small{padding:18px 0}
+.row.small h3{font-size:clamp(20px,2.6vw,26px);letter-spacing:-.02em;font-weight:600}
+.row.small p{margin-top:6px;font-size:16px}
+.row.next h3{color:var(--muted);font-weight:600}
+.about{display:grid;grid-template-columns:minmax(0,1.3fr) minmax(0,1fr);gap:48px;padding:22px 0 10px}
+.about p{margin:0 0 16px;max-width:56ch;font-size:19px;line-height:1.5}
+dl{margin:0;border-top:1px solid var(--ink)}
+dl div{padding:12px 0;border-bottom:1px solid var(--soft)}
+dt{font-size:14px;font-weight:600;color:var(--red)}
+dd{margin:2px 0 0;font-size:16px}
+.cta{margin-top:70px;border-top:3px solid var(--rule);padding:clamp(28px,6vw,64px) 0 10px}
+.cta a{display:inline-block;font-weight:800;font-size:clamp(30px,6.5vw,76px);line-height:1;letter-spacing:-.04em;text-decoration:none;border-bottom:.08em solid var(--red);padding-bottom:.06em}
+.cta a:hover{background:var(--red);color:#fff;border-color:var(--red)}
+.cta p{margin:16px 0 0;color:var(--muted);font-size:16px}
+footer{margin-top:50px;font-size:13px;color:var(--muted)}
 
-      .hero {
-        padding: clamp(48px, 10vw, 110px) 0 clamp(40px, 8vw, 90px);
-      }
-      h1 {
-      margin: 0;
-      font-weight: 800;
-      font-size: 100px !important;
-      line-height: 0.88;
-      letter-spacing: -0.045em;
+/* ---------- abertura ---------- */
+.hero .thesis{max-width:19em;font-family:var(--serif);font-style:italic;font-weight:400;font-size:clamp(28px,4.4vw,52px);line-height:1.12;letter-spacing:-.015em}
+.hero .thesis em{color:var(--red);font-style:italic}
+.hero .who{max-width:36em;margin-top:24px;font-size:19px;font-weight:400;line-height:1.45;letter-spacing:0}
+
+/* ---------- perguntas ---------- */
+.questions{margin:0;padding:0;list-style:none}
+.questions li{border-bottom:1px solid var(--soft)}
+.questions li:last-child{border-bottom:0}
+.questions a{display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:4px 24px;padding:16px 0;text-decoration:none}
+.questions span{font-family:var(--serif);font-style:italic;font-size:clamp(22px,3vw,32px);line-height:1.2}
+.questions b{font-size:14px;color:var(--muted);font-weight:600}
+.questions a:hover span,.questions a:hover b{color:var(--red)}
+
+/* ---------- projetos: cada um com sua placa ---------- */
+.row{grid-template-columns:52px minmax(0,1fr) 220px}
+.row.small{grid-template-columns:52px minmax(0,1fr)}
+.plate{align-self:start;width:220px;height:150px;border:1.5px solid var(--ink);display:block}
+.plate text{font-family:var(--f);fill:var(--ink)}
+.plate .r{fill:var(--red)}
+.plate .w{fill:var(--paper)}
+.plate .l{fill:none;stroke:var(--ink);stroke-width:1.5}
+.plate .lr{fill:none;stroke:var(--red);stroke-width:3}
+
+/* ---------- ficção em destaque ---------- */
+.book{display:grid;grid-template-columns:250px minmax(0,1fr);gap:48px;padding:28px 0 18px;align-items:center}
+.cover{aspect-ratio:2/3;background:var(--red);color:#fff;padding:20px;display:flex;flex-direction:column;justify-content:space-between;box-shadow:10px 10px 0 var(--ink)}
+.cover strong{font-size:112px;line-height:.85;letter-spacing:-.06em}
+.cover span{font-size:34px;font-weight:800;letter-spacing:-.03em}
+.cover small{font-size:12px;font-weight:600;letter-spacing:.3em;text-transform:uppercase}
+.book h3{margin:0;font-size:clamp(36px,6vw,68px);line-height:1;letter-spacing:-.04em}
+.book blockquote{margin:18px 0 0;font-family:var(--serif);font-style:italic;font-size:clamp(21px,2.6vw,27px);line-height:1.3;max-width:27em}
+.book p{max-width:56ch;margin:14px 0 0}
+.actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
+.btn{display:inline-block;padding:12px 22px;border:2px solid var(--ink);font-weight:600;text-decoration:none}
+.btn.primary{background:var(--ink);color:#fff}
+.btn:hover{background:var(--red);border-color:var(--red);color:#fff}
+
+@media(max-width:760px){
+.about{grid-template-columns:1fr;gap:28px}
+.row{grid-template-columns:38px minmax(0,1fr);gap:0 12px}
+.tick{width:34px;height:34px}
+.page{padding:0 18px 32px}
+.row,.row.small{grid-template-columns:38px minmax(0,1fr)}
+.plate{grid-column:2;margin-top:16px;width:100%;max-width:260px;height:auto;aspect-ratio:22/15}
+.book{grid-template-columns:1fr;gap:34px}
+.cover{width:210px}
+.cover strong{font-size:92px}
 }
-      }
-      .hero p {
-        margin: clamp(24px, 4vw, 36px) 0 0;
-        max-width: 24em;
-        font-size: clamp(22px, 3.3vw, 36px);
-        line-height: 1.18;
-        font-weight: 600;
-        letter-spacing: -0.02em;
-      }
-      .hero small {
-        display: block;
-        margin-top: 18px;
-        font-size: 16px;
-        font-weight: 400;
-        color: var(--muted);
-        letter-spacing: 0;
-      }
+@media(prefers-reduced-motion:reduce){.tick path{animation:none}.row h3 a{transition:none}}
+</style>
+</head>
+<body>
+<div class="page">
+  <div class="top"><span>Cristiane Vaz</span><a id="topLink" href="#">LinkedIn</a></div>
 
-      h2 {
-        margin: 0 0 6px;
-        font-size: 15px;
-        font-weight: 600;
-        color: var(--muted);
-        letter-spacing: 0;
-      }
-      section {
-        border-top: 3px solid var(--rule);
-        padding-top: 14px;
-        margin-top: 20px;
-      }
+  <header class="hero">
+    <h1>Cristiane<br />Vaz</h1>
+    <p class="thesis">Entre o que deveria acontecer e o que acontece, há uma história que os números não contam. <em>Eu vou atrás dela.</em></p>
+    <p class="who" id="intro"></p>
+  </header>
 
-      .row {
-        display: grid;
-        grid-template-columns: 52px minmax(0, 1fr);
-        gap: 0 18px;
-        padding: 26px 0;
-        border-bottom: 1px solid var(--soft);
-      }
-      .row:last-child {
-        border-bottom: 0;
-      }
-      .tick {
-        width: 44px;
-        height: 44px;
-        margin-top: 4px;
-        overflow: visible;
-      }
-      .tick path {
-        fill: none;
-        stroke: var(--red);
-        stroke-width: 4.2;
-        stroke-linecap: round;
-        stroke-linejoin: round;
-        stroke-dasharray: 70;
-        stroke-dashoffset: 0;
-        animation: draw 0.55s cubic-bezier(0.5, 0, 0.2, 1) both;
-        animation-delay: calc(0.35s + var(--i) * 0.22s);
-      }
-      .tick.open rect {
-        fill: none;
-        stroke: var(--ink);
-        stroke-width: 2.6;
-        stroke-dasharray: 5 5;
-      }
-      @keyframes draw {
-        from {
-          stroke-dashoffset: 70;
-        }
-        to {
-          stroke-dashoffset: 0;
-        }
-      }
-      .row h3 {
-        margin: 0;
-        font-size: clamp(26px, 4.4vw, 46px);
-        line-height: 1.05;
-        letter-spacing: -0.03em;
-        font-weight: 800;
-      }
-      .row h3 a {
-        text-decoration: none;
-        background: linear-gradient(var(--red), var(--red)) 0 100%/0 0.09em
-          no-repeat;
-        transition: background-size 0.25s;
-      }
-      .row h3 a:hover {
-        background-size: 100% 0.09em;
-      }
-      .row p {
-        margin: 10px 0 0;
-        max-width: 58ch;
-        color: #2b2e32;
-      }
-      .meta {
-        margin-top: 10px;
-        font-size: 14px;
-        font-weight: 600;
-        color: var(--muted);
-      }
-      .row.small {
-        padding: 18px 0;
-      }
-      .row.small h3 {
-        font-size: clamp(20px, 2.6vw, 26px);
-        letter-spacing: -0.02em;
-        font-weight: 600;
-      }
-      .row.small p {
-        margin-top: 6px;
-        font-size: 16px;
-      }
-      .row.next h3 {
-        color: var(--muted);
-        font-weight: 600;
-      }
+  <section aria-labelledby="h-q">
+    <h2 id="h-q">Perguntas em aberto</h2>
+    <ul class="questions" id="questions"></ul>
+  </section>
 
-      .about {
-        display: grid;
-        grid-template-columns: minmax(0, 1.3fr) minmax(0, 1fr);
-        gap: 48px;
-        padding: 22px 0 10px;
-      }
-      .about p {
-        margin: 0 0 16px;
-        max-width: 56ch;
-        font-size: 19px;
-        line-height: 1.5;
-      }
-      dl {
-        margin: 0;
-        border-top: 1px solid var(--ink);
-      }
-      dl div {
-        padding: 12px 0;
-        border-bottom: 1px solid var(--soft);
-      }
-      dt {
-        font-size: 14px;
-        font-weight: 600;
-        color: var(--red);
-      }
-      dd {
-        margin: 2px 0 0;
-        font-size: 16px;
-      }
+  <section aria-labelledby="h-proj">
+    <h2 id="h-proj">Para jogar e usar</h2>
+    <div id="projects"></div>
+  </section>
 
-      .cta {
-        margin-top: 70px;
-        border-top: 3px solid var(--rule);
-        padding: clamp(28px, 6vw, 64px) 0 10px;
-      }
-      .cta a {
-        display: inline-block;
-        font-weight: 800;
-        font-size: clamp(30px, 6.5vw, 76px);
-        line-height: 1;
-        letter-spacing: -0.04em;
-        text-decoration: none;
-        border-bottom: 0.08em solid var(--red);
-        padding-bottom: 0.06em;
-      }
-      .cta a:hover {
-        background: var(--red);
-        color: #fff;
-        border-color: var(--red);
-      }
-      .cta p {
-        margin: 16px 0 0;
-        color: var(--muted);
-        font-size: 16px;
-      }
-      footer {
-        margin-top: 50px;
-        font-size: 13px;
-        color: var(--muted);
-      }
-
-
-      /* ---------- abertura ---------- */
-      .hero { padding: clamp(40px, 8vw, 96px) 0 clamp(36px, 6vw, 72px); }
-      .hero .thesis {
-        max-width: 19em;
-        font-family: var(--serif);
-        font-style: italic;
-        font-weight: 400;
-        font-size: clamp(28px, 4.4vw, 52px);
-        line-height: 1.12;
-        letter-spacing: -0.015em;
-      }
-      .hero .thesis em { color: var(--red); font-style: italic; }
-      .hero .who {
-        max-width: 36em;
-        margin-top: 24px;
-        font-size: 19px;
-        font-weight: 400;
-        line-height: 1.45;
-        letter-spacing: 0;
-      }
-
-      /* ---------- perguntas ---------- */
-      .questions { margin: 0; padding: 0; list-style: none; }
-      .questions li { border-bottom: 1px solid var(--soft); }
-      .questions li:last-child { border-bottom: 0; }
-      .questions a {
-        display: flex;
-        justify-content: space-between;
-        align-items: baseline;
-        flex-wrap: wrap;
-        gap: 4px 24px;
-        padding: 16px 0;
-        text-decoration: none;
-      }
-      .questions span {
-        font-family: var(--serif);
-        font-style: italic;
-        font-size: clamp(22px, 3vw, 32px);
-        line-height: 1.2;
-      }
-      .questions b { font-size: 14px; color: var(--muted); font-weight: 600; }
-      .questions a:hover span, .questions a:hover b { color: var(--red); }
-
-      /* ---------- projetos: cada um com sua placa ---------- */
-      .row { grid-template-columns: 52px minmax(0, 1fr) 220px; }
-      .row.small { grid-template-columns: 52px minmax(0, 1fr); }
-      .plate {
-        align-self: start;
-        width: 220px;
-        height: 150px;
-        border: 1.5px solid var(--ink);
-        display: block;
-      }
-      .plate text { font-family: var(--f); fill: var(--ink); }
-      .plate .r { fill: var(--red); }
-      .plate .w { fill: var(--paper); }
-      .plate .l { fill: none; stroke: var(--ink); stroke-width: 1.5; }
-      .plate .lr { fill: none; stroke: var(--red); stroke-width: 3; }
-
-      /* ---------- ficção em destaque ---------- */
-      .book {
-        display: grid;
-        grid-template-columns: 250px minmax(0, 1fr);
-        gap: 48px;
-        padding: 28px 0 18px;
-        align-items: center;
-      }
-      .cover {
-        aspect-ratio: 2 / 3;
-        background: var(--red);
-        color: #fff;
-        padding: 20px;
-        display: flex;
-        flex-direction: column;
-        justify-content: space-between;
-        box-shadow: 10px 10px 0 var(--ink);
-      }
-      .cover strong { font-size: 112px; line-height: 0.85; letter-spacing: -0.06em; }
-      .cover span { font-size: 34px; font-weight: 800; letter-spacing: -0.03em; }
-      .cover small { font-size: 12px; font-weight: 600; letter-spacing: 0.3em; text-transform: uppercase; }
-      .book h3 {
-        margin: 0;
-        font-size: clamp(36px, 6vw, 68px);
-        line-height: 1;
-        letter-spacing: -0.04em;
-      }
-      .book blockquote {
-        margin: 18px 0 0;
-        font-family: var(--serif);
-        font-style: italic;
-        font-size: clamp(21px, 2.6vw, 27px);
-        line-height: 1.3;
-        max-width: 27em;
-      }
-      .book p { max-width: 56ch; margin: 14px 0 0; }
-      .actions { display: flex; flex-wrap: wrap; gap: 12px; margin-top: 22px; }
-      .btn {
-        display: inline-block;
-        padding: 12px 22px;
-        border: 2px solid var(--ink);
-        font-weight: 600;
-        text-decoration: none;
-      }
-      .btn.primary { background: var(--ink); color: #fff; }
-      .btn:hover { background: var(--red); border-color: var(--red); color: #fff; }
-
-      @media (max-width: 760px) {
-        .about {
-          grid-template-columns: 1fr;
-          gap: 28px;
-        }
-        .row {
-          grid-template-columns: 38px minmax(0, 1fr);
-          gap: 0 12px;
-        }
-        .tick {
-          width: 34px;
-          height: 34px;
-        }
-        .page {
-          padding: 0 18px 32px;
-        }
-        .row, .row.small { grid-template-columns: 38px minmax(0, 1fr); }
-        .plate { grid-column: 2; margin-top: 16px; width: 100%; max-width: 260px; height: auto; aspect-ratio: 22 / 15; }
-        .book { grid-template-columns: 1fr; gap: 34px; }
-        .cover { width: 210px; }
-        .cover strong { font-size: 92px; }
-      }
-      @media (prefers-reduced-motion: reduce) {
-        .tick path {
-          animation: none;
-        }
-        .row h3 a {
-          transition: none;
-        }
-      }
-    </style>
-  </head>
-  <body>
-    <div class="page">
-      <div class="top">
-        <span>Cristiane Vaz</span><a id="topLink" href="#">LinkedIn</a>
-      </div>
-
-      <header class="hero">
-        <h1>Cristiane<br />Vaz</h1>
-        <p class="thesis">
-          Entre o que deveria acontecer e o que acontece, há uma história que
-          os números não contam. <em>Eu vou atrás dela.</em>
-        </p>
-        <p class="who" id="intro"></p>
-      </header>
-
-      <section aria-labelledby="h-q">
-        <h2 id="h-q">Perguntas em aberto</h2>
-        <ul class="questions" id="questions"></ul>
-      </section>
-
-      <section aria-labelledby="h-proj">
-        <h2 id="h-proj">Para jogar e usar</h2>
-        <div id="projects"></div>
-      </section>
-
-      <section id="ficcao" aria-labelledby="h-fic">
-        <h2 id="h-fic">Ficção</h2>
-        <div class="book">
-          <div class="cover" aria-hidden="true">
-            <strong>41</strong><span>Pendências</span><small>Cristiane Vaz</small>
-          </div>
-          <div>
-            <h3>Pendências</h3>
-            <blockquote>
-              Dezessete dias depois de ser demitida, Vera digita a senha de
-              sempre. A tela a deixa entrar.
-            </blockquote>
-            <p>
-              Uma história sobre trabalho, lealdade e acessos que ninguém
-              lembrou de encerrar. Ebook em PDF, 13 capítulos.
-            </p>
-            <div class="actions">
-              <a class="btn primary" id="bookDownload" href="#">Baixar o ebook (PDF)</a>
-              <a class="btn" id="bookRead" href="#" target="_blank" rel="noopener">Ler no navegador</a>
-            </div>
-          </div>
+  <section id="ficcao" aria-labelledby="h-fic">
+    <h2 id="h-fic">Ficção</h2>
+    <div class="book">
+      <div class="cover" aria-hidden="true"><strong>41</strong><span>Pendências</span><small>Cristiane Vaz</small></div>
+      <div>
+        <h3>Pendências</h3>
+        <blockquote>Dezessete dias depois de ser demitida, Vera digita a senha de sempre. A tela a deixa entrar.</blockquote>
+        <p>Uma história sobre trabalho, lealdade e acessos que ninguém lembrou de encerrar. Ebook em PDF, 13 capítulos.</p>
+        <div class="actions">
+          <a class="btn primary" id="bookDownload" href="#">Baixar o ebook (PDF)</a>
+          <a class="btn" id="bookRead" href="#" target="_blank" rel="noopener">Ler no navegador</a>
         </div>
-      </section>
-
-      <section aria-labelledby="h-wr">
-        <h2 id="h-wr">Para ler e discutir</h2>
-        <div id="writings"></div>
-      </section>
-
-      <section aria-labelledby="h-about">
-        <h2 id="h-about">Sobre</h2>
-        <div class="about">
-          <div id="about"></div>
-          <dl id="facts"></dl>
-        </div>
-      </section>
-
-      <div class="cta">
-        <a id="bigLink" href="#" target="_blank" rel="noopener"
-          >Trajetória completa no LinkedIn</a
-        >
-        <p>Currículo, experiências e textos novos ficam por lá.</p>
       </div>
-
-      <footer>
-        <span id="year"></span> · Material educativo e obras de ficção. Opiniões
-        pessoais.
-      </footer>
     </div>
+  </section>
 
-    <script>
-      /* =====================================================================
+  <section aria-labelledby="h-wr">
+    <h2 id="h-wr">Para ler e discutir</h2>
+    <div id="writings"></div>
+  </section>
+
+  <section aria-labelledby="h-about">
+    <h2 id="h-about">Sobre</h2>
+    <div class="about"><div id="about"></div><dl id="facts"></dl></div>
+  </section>
+
+  <div class="cta">
+    <a id="bigLink" href="#" target="_blank" rel="noopener">Trajetória completa no LinkedIn</a>
+    <p>Currículo, experiências e textos novos ficam por lá.</p>
+  </div>
+
+  <footer><span id="year"></span> · Material educativo e obras de ficção. Opiniões pessoais.</footer>
+</div>
+
+<script>
+/* =====================================================================
    EDITE AQUI
    ===================================================================== */
-      const SITE = {
-        intro:
-          "Nem sempre me interessam as respostas mais rápidas, mas as perguntas que elas deixam para trás. Gosto de questionar, conectar ideias e experimentar outras perspectivas.",
-        ebookId: "1N1F5XwkvPOSYqJ38aq3U9qm5bgmhARHX",
-        questions: [
-          ["Um controle formalmente perfeito ainda pode falhar?", "Pendências, a ficção", "#ficcao"],
-          ["O que a amostra deixa passar?", "Faro", "https://faro-grc.streamlit.app/"],
-          ["Como decidir sem uma resposta anunciada como certa?", "Pendências, o jogo", "https://jogo-pendencias.netlify.app/"],
-          ["O que entregamos à IA sem perceber?", "Artigo", "https://lnkd.in/p/deTZR-rA"],
-        ],
-        linkedin: "https://www.linkedin.com/in/cristianevaz",
-        about: [
-          "Comecei em auditoria externa e hoje trabalho com riscos e controles internos. No caminho, passei por fraude, due diligence, SOX e análise de dados com Python.",
-          "Estes projetos nasceram de perguntas que ouvi no dia a dia: como testar uma área pela primeira vez, como auditar sustentabilidade na prática, como um controle formalmente perfeito ainda pode falhar. Em vez de explicar só em texto, gosto de transformar o assunto em algo que dá para jogar ou usar.",
-        ],
-        facts: [
-          [
-            "Áreas",
-            "Riscos, controles internos, auditoria, prevenção a fraudes",
-          ],
-          [
-            "Temas",
-            "Fraude, segurança da informação, IFRS S1/S2, CPC 51 (IFRS 18), reforma tributária, auditoria contínua",
-          ],
-          ["Formatos", "Jogos, ferramentas, ficção, e-book e carrosséis"],
-        ],
-      };
+const SITE = {
+  intro: "Nem sempre me interessam as respostas mais rápidas, mas as perguntas que elas deixam para trás. Gosto de questionar, conectar ideias e experimentar outras perspectivas.",
+  ebookId: "1N1F5XwkvPOSYqJ38aq3U9qm5bgmhARHX",
+  /* Perguntas em aberto: cada uma leva a um post do LinkedIn. [pergunta, rótulo, link] */
+  questions: [
+    ["O que a amostra deixa passar?", "Carrossel no LinkedIn", "https://lnkd.in/p/dtiMBp48"],
+    ["Existe evidência em ata ou é apenas protocolo?", "Post no LinkedIn", "https://lnkd.in/p/dyp3SRas"],
+    ["O prazo das novas normas é mesmo 2027?", "Artigo no LinkedIn", "https://lnkd.in/p/dEw2MjPa"],
+    ["Sua estrutura de controles aguenta a reforma tributária?", "Carrossel no LinkedIn", "https://lnkd.in/p/dymkDQRt"],
+    ["O que entregamos à IA sem perceber?", "Artigo no LinkedIn", "https://lnkd.in/p/deTZR-rA"]
+  ],
+  linkedin: "https://www.linkedin.com/in/cristianevaz",
+  about: [
+    "Comecei em auditoria externa e hoje trabalho com riscos e controles internos. No caminho, passei por fraude, due diligence, SOX e análise de dados com Python.",
+    "Estes projetos nasceram de perguntas que ouvi no dia a dia: como testar uma área pela primeira vez, como auditar sustentabilidade na prática, como um controle formalmente perfeito ainda pode falhar. Em vez de explicar só em texto, gosto de transformar o assunto em algo que dá para jogar ou usar."
+  ],
+  facts: [
+    ["Áreas", "Riscos, controles internos, auditoria, prevenção a fraudes"],
+    ["Temas", "Fraude, segurança da informação, IFRS S1/S2, CPC 51 (IFRS 18), reforma tributária, auditoria contínua"],
+    ["Formatos", "Jogos, ferramentas, ficção, e-book e carrosséis"]
+  ]
+};
 
-      /* Para adicionar um projeto, copie um bloco. status: "on" (ticado) ou "soon" (pendente, sem link). */
-      const PROJECTS = [
-        {
-          kind: "Jogo",
-          status: "on",
-          title: "Audit Quest",
-          art: "quest",
-          text: "Pratique a teoria de auditoria jogando: lide com clientes, responda cases, enfrente o Zeca Urubu e concorra à promoção.",
-          meta: "Jogo · Python, Streamlit",
-          url: "https://audit-quest.streamlit.app/",
-        },
-        {
-          kind: "Jogo",
-          status: "on",
-          title: "Pendências",
-          art: "choices",
-          text: "Uma investigação interativa sobre auditoria, fraude e segurança da informação. Seis decisões, 5 a 8 minutos, nenhuma resposta anunciada como certa.",
-          meta: "Jogo · HTML, CSS, JavaScript",
-          url: "https://jogo-pendencias.netlify.app/",
-        },
-        {
-          kind: "Ferramenta",
-          status: "on",
-          title: "Faro",
-          art: "faro",
-          text: "Monitor de auditoria contínua, feito para olhar a população inteira e não apenas uma amostra.",
-          meta: "Ferramenta · Python, Streamlit",
-          url: "https://faro-grc.streamlit.app/",
-        },
-        {
-          kind: "Ferramenta",
-          status: "on",
-          title: "IFRS S1/S2 Readiness Check",
-          art: "ifrs",
-          text: "Autoavaliação sobre o nível de preparação para divulgações de sustentabilidade. Ferramenta educacional para fins informativos.",
-          meta: "Ferramenta · Python, Streamlit",
-          url: "https://vaz-ifrs.streamlit.app/",
-        },
-        {
-          kind: "E-book",
-          status: "on",
-          title: "Auditoria para Pica-Paus",
-          art: "ebook",
-          text: "Dicas de papéis de trabalho, NBCs e CPCs, checklists e boas práticas para quem está começando em auditoria.",
-          meta: "E-book · Amazon Kindle",
-          url: "https://www.amazon.com.br/dp/B0FJZNMNLF",
-        },
-      ];
-      /* Escritos levam ao LinkedIn. Para levar a um post específico, adicione url:"https://www.linkedin.com/posts/..." */
-      const WRITINGS = [
-        {
-          title: "Amostra ou 100%?",
-          text: "Uma nota fiscal duplicada com dois dígitos trocados pode passar batido numa amostra. Testando 100% da população, ela aparece.",
-          meta: "Carrossel · 8 páginas",
-          url: "https://lnkd.in/p/dtiMBp48",
-        },
-        {
-          title: "IFRS S1 e S2 na prática",
-          text: "Chega de apenas ler resumos sobre as novas normas de sustentabilidade: como auditar isso na prática.",
-          meta: "Carrossel · 5 páginas",
-          url: "https://lnkd.in/p/dyp3SRas", // Substitua pelo link correto se este estiver repetido
-        },
-        {
-          title: "Impactos operacionais da Reforma Tributária",
-          text: "Dado mestre, contratos de longo prazo e rastreabilidade: os pontos de atenção para quem trabalha com Riscos e Auditoria.",
-          meta: "Carrossel · 4 páginas",
-          url: "https://lnkd.in/p/dymkDQRt",
-        },
-        {
-          title: "CPC 51 (IFRS 18): o prazo prático já começou",
-          text: "Deixar a transição para 2027 é um engano: o ERP precisa registrar tudo ajustado já em 2026 para gerar o comparativo obrigatório.",
-          meta: "Artigo",
-          url: "https://lnkd.in/p/dEw2MjPa",
-        },
-        {
-          title: "A trend das caricaturas do ChatGPT e os controles",
-          text: "A IA não acessa sistemas livremente, mas conecta os pontos do que entregamos voluntariamente. Governança e treinamento precisam andar no ritmo da tecnologia.",
-          meta: "Artigo",
-          url: "https://lnkd.in/p/deTZR-rA", // Substitua pelo link correto se este estiver repetido
-        },
-      ];
+/* Para adicionar um projeto, copie um bloco. status: "on" (ticado) ou "soon" (pendente, sem link). */
+const PROJECTS = [
+  {kind:"Jogo", status:"on", title:"Audit Quest", art:"quest",
+   text:"Pratique a teoria de auditoria jogando: lide com clientes, responda cases, enfrente o Zeca Urubu e concorra à promoção.",
+   meta:"Jogo · Python, Streamlit", url:"https://audit-quest.streamlit.app/"},
+  {kind:"Jogo", status:"on", title:"Pendências", art:"choices",
+   text:"Uma investigação interativa sobre auditoria, fraude e segurança da informação. Seis decisões, 5 a 8 minutos, nenhuma resposta anunciada como certa.",
+   meta:"Jogo · HTML, CSS, JavaScript", url:"https://jogo-pendencias.netlify.app/"},
+  {kind:"Ferramenta", status:"on", title:"Faro", art:"faro",
+   text:"Monitor de auditoria contínua, feito para olhar a população inteira e não apenas uma amostra.",
+   meta:"Ferramenta · Python, Streamlit", url:"https://faro-grc.streamlit.app/"},
+  {kind:"Ferramenta", status:"on", title:"IFRS S1/S2 Readiness Check", art:"ifrs",
+   text:"Autoavaliação sobre o nível de preparação para divulgações de sustentabilidade. Ferramenta educacional para fins informativos.",
+   meta:"Ferramenta · Python, Streamlit", url:"https://vaz-ifrs.streamlit.app/"},
+  {kind:"E-book", status:"on", title:"Auditoria para Pica-Paus", art:"ebook",
+   text:"Dicas de papéis de trabalho, NBCs e CPCs, checklists e boas práticas para quem está começando em auditoria.",
+   meta:"E-book · Amazon Kindle", url:"https://www.amazon.com.br/dp/B0FJZNMNLF"}
+];
 
-      /* =====================================================================
+/* Escritos levam aos posts do LinkedIn. */
+const WRITINGS = [
+  {title:"Amostra ou 100%?",
+   text:"Uma nota fiscal duplicada com dois dígitos trocados pode passar batido numa amostra. Testando 100% da população, ela aparece.",
+   meta:"Carrossel · 8 páginas", url:"https://lnkd.in/p/dtiMBp48"},
+  {title:"IFRS S1 e S2 na prática",
+   text:"Chega de apenas ler resumos sobre as novas normas de sustentabilidade: como auditar isso na prática.",
+   meta:"Carrossel · 5 páginas", url:"https://lnkd.in/p/dyp3SRas"},
+  {title:"Impactos operacionais da Reforma Tributária",
+   text:"Dado mestre, contratos de longo prazo e rastreabilidade: os pontos de atenção para quem trabalha com Riscos e Auditoria.",
+   meta:"Carrossel · 4 páginas", url:"https://lnkd.in/p/dymkDQRt"},
+  {title:"CPC 51 (IFRS 18): o prazo prático já começou",
+   text:"Deixar a transição para 2027 é um engano: o ERP precisa registrar tudo ajustado já em 2026 para gerar o comparativo obrigatório.",
+   meta:"Artigo", url:"https://lnkd.in/p/dEw2MjPa"},
+  {title:"A trend das caricaturas do ChatGPT e os controles",
+   text:"A IA não acessa sistemas livremente, mas conecta os pontos do que entregamos voluntariamente. Governança e treinamento precisam andar no ritmo da tecnologia.",
+   meta:"Artigo", url:"https://lnkd.in/p/deTZR-rA"}
+];
+
+/* =====================================================================
    NÃO PRECISA MEXER DAQUI PARA BAIXO
    ===================================================================== */
-      const esc = (s) =>
-        String(s).replace(
-          /[&<>"]/g,
-          (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c],
-        );
-      const $ = (id) => document.getElementById(id);
-      $("intro").textContent = SITE.intro;
-      $("year").textContent =
-        "© " + new Date().getFullYear() + " Cristiane Vaz";
-      $("topLink").href = SITE.linkedin;
-      $("topLink").target = "_blank";
-      $("topLink").rel = "noopener";
-      $("bigLink").href = SITE.linkedin;
-      $("about").innerHTML = SITE.about.map((t) => `<p>${esc(t)}</p>`).join("");
-      $("facts").innerHTML = SITE.facts
-        .map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`)
-        .join("");
+const esc = (s) => String(s).replace(/[&<>"]/g, (c) => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"})[c]);
+const $ = (id) => document.getElementById(id);
+$("intro").textContent = SITE.intro;
+$("year").textContent = "© " + new Date().getFullYear() + " Cristiane Vaz";
+$("topLink").href = SITE.linkedin; $("topLink").target = "_blank"; $("topLink").rel = "noopener";
+$("bigLink").href = SITE.linkedin;
+$("about").innerHTML = SITE.about.map((t) => `<p>${esc(t)}</p>`).join("");
+$("facts").innerHTML = SITE.facts.map(([k, v]) => `<div><dt>${esc(k)}</dt><dd>${esc(v)}</dd></div>`).join("");
 
-      /* Placas dos projetos: cada "art" é um desenho em SVG (220 x 150). */
-      const range = (n) => Array.from({ length: n }, (_, i) => i);
-      const ART = {
-        quest: range(5).map((i) => `<rect class="${i === 4 ? "r" : "l"}" x="${18 + i * 38}" y="${108 - i * 22}" width="32" height="${24 + i * 22}"/>`).join("") +
-          `<text x="16" y="34" font-size="20" font-weight="800">promoção?</text>`,
-        choices: `<path class="l" d="M20 75H60L90 40H130M60 75L90 110H130M130 40L160 22H196M130 40L160 58H196M130 110L160 92H196M130 110L160 128H196"/><circle class="r" cx="20" cy="75" r="8"/>` +
-          `<text x="14" y="136" font-size="14" font-weight="600">6 decisões</text>`,
-        faro: range(104).map((i) => `<circle ${i === 61 ? 'class="r" r="6"' : 'r="2.8"'} cx="${20 + (i % 13) * 15}" cy="${18 + Math.floor(i / 13) * 13}"/>`).join("") +
-          `<text x="14" y="138" font-size="14" font-weight="600">100% da população</text>`,
-        ifrs: `<text x="16" y="62" font-size="52" font-weight="800">S1</text><text class="r" x="124" y="62" font-size="52" font-weight="800">S2</text>` +
-          range(10).map((i) => `<rect class="${i < 6 ? "r" : "l"}" x="${16 + i * 19}" y="94" width="14" height="32"/>`).join(""),
-        ebook: range(6).map((i) => `<path class="l" d="M52 ${30 + i * 20}H204"/><path class="lr" d="M18 ${23 + i * 20}l6 7l12 -15"/>`).join(""),
-      };
-      const plate = (k) => ART[k] ? `<svg class="plate" viewBox="0 0 220 150" aria-hidden="true">${ART[k]}</svg>` : "";
-      $("questions").innerHTML = SITE.questions
-        .map(([q, where, url]) => `<li><a href="${esc(url)}"${url.startsWith("#") ? "" : ' target="_blank" rel="noopener"'}><span>${esc(q)}</span><b>${esc(where)} →</b></a></li>`)
-        .join("");
-      $("bookDownload").href = "https://drive.google.com/uc?export=download&id=" + SITE.ebookId;
-      $("bookRead").href = "https://drive.google.com/file/d/" + SITE.ebookId + "/view";
+/* Placas dos projetos: cada "art" é um desenho em SVG (220 x 150). */
+const range = (n) => Array.from({length: n}, (_, i) => i);
+const ART = {
+  quest: range(5).map((i) => `<rect class="${i === 4 ? "r" : "l"}" x="${18 + i * 38}" y="${108 - i * 22}" width="32" height="${24 + i * 22}"/>`).join("") +
+    `<text x="16" y="34" font-size="20" font-weight="800">promoção?</text>`,
+  choices: `<path class="l" d="M20 75H60L90 40H130M60 75L90 110H130M130 40L160 22H196M130 40L160 58H196M130 110L160 92H196M130 110L160 128H196"/><circle class="r" cx="20" cy="75" r="8"/>` +
+    `<text x="14" y="136" font-size="14" font-weight="600">6 decisões</text>`,
+  faro: range(104).map((i) => `<circle ${i === 61 ? 'class="r" r="6"' : 'r="2.8"'} cx="${20 + (i % 13) * 15}" cy="${18 + Math.floor(i / 13) * 13}"/>`).join("") +
+    `<text x="14" y="138" font-size="14" font-weight="600">100% da população</text>`,
+  ifrs: `<text x="16" y="62" font-size="52" font-weight="800">S1</text><text class="r" x="124" y="62" font-size="52" font-weight="800">S2</text>` +
+    range(10).map((i) => `<rect class="${i < 6 ? "r" : "l"}" x="${16 + i * 19}" y="94" width="14" height="32"/>`).join(""),
+  ebook: range(6).map((i) => `<path class="l" d="M52 ${30 + i * 20}H204"/><path class="lr" d="M18 ${23 + i * 20}l6 7l12 -15"/>`).join("")
+};
+const plate = (k) => ART[k] ? `<svg class="plate" viewBox="0 0 220 150" aria-hidden="true">${ART[k]}</svg>` : "";
+$("questions").innerHTML = SITE.questions
+  .map(([q, where, url]) => `<li><a href="${esc(url)}" target="_blank" rel="noopener"><span>${esc(q)}</span><b>${esc(where)} →</b></a></li>`)
+  .join("");
+$("bookDownload").href = "https://drive.google.com/uc?export=download&id=" + SITE.ebookId;
+$("bookRead").href = "https://drive.google.com/file/d/" + SITE.ebookId + "/view";
 
-      const TICK = (i) =>
-        `<svg class="tick" style="--i:${i}" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 23c4 3 8 8 10 13C21 22 29 11 40 5"/></svg>`;
-      const OPEN = `<svg class="tick open" viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="3"/></svg>`;
-      const title = (p, href) =>
-        href
-          ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(p.title)}</a>`
-          : esc(p.title);
+const TICK = (i) => `<svg class="tick" style="--i:${i}" viewBox="0 0 44 44" aria-hidden="true"><path d="M5 23c4 3 8 8 10 13C21 22 29 11 40 5"/></svg>`;
+const OPEN = `<svg class="tick open" viewBox="0 0 44 44" aria-hidden="true"><rect x="6" y="6" width="32" height="32" rx="3"/></svg>`;
+const title = (p, href) => href ? `<a href="${esc(href)}" target="_blank" rel="noopener">${esc(p.title)}</a>` : esc(p.title);
 
-      $("projects").innerHTML =
-        PROJECTS.map(
-          (p, i) => `
+$("projects").innerHTML = PROJECTS.map((p, i) => `
   <article class="row">${p.status === "on" ? TICK(i) : OPEN}
     <div><h3>${title(p, p.status === "on" ? p.url : "")}</h3><p>${esc(p.text)}</p><div class="meta">${esc(p.meta)}${p.status === "on" ? "" : " · em breve"}</div></div>
     ${plate(p.art)}
-  </article>`,
-        ).join("") +
-        `
+  </article>`).join("") + `
   <article class="row next">${OPEN}<div><h3>Próxima ideia</h3><p>Em construção.</p></div></article>`;
 
-      $("writings").innerHTML = WRITINGS.map(
-        (w, i) => `
+$("writings").innerHTML = WRITINGS.map((w, i) => `
   <article class="row small">${TICK(PROJECTS.length + i)}
     <div><h3>${title(w, w.url || SITE.linkedin)}</h3><p>${esc(w.text)}</p><div class="meta">${esc(w.meta)}</div></div>
-  </article>`,
-      ).join("");
-    </script>
-  </body>
+  </article>`).join("");
+</script>
+</body>
 </html>
